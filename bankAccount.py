@@ -46,16 +46,3 @@ class BankAccount:
     
     def set_routing_number(self, routing_number):
         self.__routing_number = routing_number
-
-account1 = BankAccount("Muhamed", 12000, 100, "123456789", "987654321")
-account2 = BankAccount("Amira", 8000, 200, "987654321", "123456789")
-
-account1.print_customer_information()
-account1.deposit(200)
-account1.withdraw(100000)
-account1.withdraw(500)
-
-account2.print_customer_information()
-account2.deposit(300)
-account2.withdraw(9000)
-account2.withdraw(700)
